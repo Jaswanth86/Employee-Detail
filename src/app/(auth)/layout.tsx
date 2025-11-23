@@ -1,3 +1,5 @@
+"use client";
+
 import { OrgWeaverLogo } from "@/components/icons";
 
 export default function AuthLayout({
