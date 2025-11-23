@@ -48,7 +48,7 @@ export default function LoginPage() {
         description: "Welcome back! Redirecting you to the dashboard.",
       });
       // In a real app, you would set a session cookie or token here.
-      router.push("/employees");
+      router.push("/");
     }
   }
 
