@@ -66,7 +66,7 @@ export function AppLayout({ children }: { children: React.ReactNode }) {
 
   return (
     <SidebarProvider>
-      <Sidebar>
+      <Sidebar variant="inset" collapsible="icon">
         <SidebarHeader className="p-4">
           <div className="flex items-center gap-2">
             <OrgWeaverLogo className="size-7 shrink-0 text-primary" />
